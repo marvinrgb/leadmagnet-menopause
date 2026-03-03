@@ -74,7 +74,7 @@ export async function getDetailedAnalysis(answers: QuizAnswers, name: string) {
   WICHTIG: Nutze NUR Markdown-Überschriften (##), Fettdruck (**) und einfache Listen (-). 
   Keine HTML-Tags, keine Sonderzeichen wie # (außer für Überschriften).
   Sprache: Deutsch. 
-  Länge: Sehr ausführlich (ca. 800-1000 Wörter).`;
+  Länge: Sehr ausführlich (ca. 600-800 Wörter).`;
 
   try {
     const result = await model.generateContent(prompt);
@@ -132,6 +132,13 @@ export async function sendAnalysisEmail(data: EmailData) {
 
           <div style="color: #2D3436; font-size: 16px;">
             ${cleanFormat(detailedAnalysis)}
+          </div>
+
+          <div style="text-align: center; margin: 50px 0;">
+            <p style="margin-bottom: 20px; color: #636E72; font-size: 16px;">Möchtest du noch tiefer in deine hormonelle Gesundheit eintauchen?</p>
+            <a href="https://your-app-download-link.com" style="background-color: #8BA888; color: #ffffff; padding: 18px 35px; text-decoration: none; border-radius: 50px; font-weight: bold; display: inline-block; box-shadow: 0 4px 15px rgba(139, 168, 136, 0.4); font-size: 16px;">
+              App herunterladen für ein personalisiertes Hormonprofil
+            </a>
           </div>
 
           <div style="margin-top: 50px; padding: 30px; background-color: #FFFFFF; border-radius: 15px; border: 1px dashed #DCD9D1;">
