@@ -1,30 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Menopause Quiz App
 
-## Getting Started
+Eine moderne, empathische Webanwendung zur Analyse hormoneller Veränderungen während der Wechseljahre.
 
-First, run the development server:
+## Überblick
+Diese App bietet Frauen eine einfache und vertrauenswürdige Möglichkeit, ihre Symptome zu reflektieren und eine erste, KI-gestützte Einschätzung ihres Hormonprofils zu erhalten. Basierend auf einem interaktiven Quiz erstellt die Anwendung ein detailliertes Dossier mit personalisierten Tipps zu Ernährung, Lifestyle und Supplements.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Hauptfunktionen
+- **Interaktives Quiz:** 5 gezielte Schritte zur Erfassung von Alter, Zyklusstand, Symptomen (z.B. Hitzewallungen, Schlafstörungen) und persönlichen Zielen.
+- **KI-Analyse:** Nutzung von Google Gemini (Flash 2.0) zur Erstellung einer sofortigen Kurzzusammenfassung und eines ausführlichen, mehrseitigen Dossiers.
+- **E-Mail Versand:** Automatischer Versand des detaillierten Berichts via Resend an die Nutzerin.
+- **Call-to-Action:** Integration eines direkten Download-Links für die vollumfängliche App ("für ein personalisiertes Hormonprofil").
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Design-Philosophie
+- **Ästhetik:** "Medical-Modern" & "Empathic Tech" – inspiriert von führenden Health-Apps wie Flo und Clue.
+- **Farben:** Sanftes Beige (`#FDFBF7`), Salbeigrün (`#8BA888`) und Anthrazit (`#2D3436`).
+- **User Experience:** Fließende Übergänge durch Framer Motion, klare Typografie und ein beruhigendes, professionelles Layout.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
+- **Frontend:** Next.js (App Router), React, Tailwind CSS.
+- **Animationen:** Framer Motion.
+- **KI:** Google Generative AI (Gemini SDK).
+- **E-Mail:** Resend API.
+- **Icons:** Lucide React.
